@@ -1,2 +1,5 @@
 # Project-1
-My first python project.
+As a beginner to the world of tech, something that has disturbed me a lot is the possibiity of getting scammed. <br>
+Monster's 2026 job scam survey found that 95% of job seekers have encountered a suspicious job offer.A March 2026 Norton survey reported that Gen Z respondents were more than twice as likely as Baby Boomers to encounter job scams. <br>
+From some research I have noticed a certain pattern in the scam job or internship descriptions. Communicating purely via whatsapp or telegram, asking for a registration fee or any kind of initial payment, showing urgency "you need to agree in an hour or you lose the opportunity", etc. These are some examples of red flags to look for in descriptions. <br>
+I decided for my very first project to be exactly this, a Red Flag Checker for scam job and internship postings, since it is something I genuinely need. Right now it is going to be a very simple project but I believe as I improve my skills, I will be turning it into a much more complex and accurate product.
